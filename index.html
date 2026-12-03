@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#070b18">
+  <meta name="description" content="TECNO PLUS: diseño y desarrollo de páginas web modernas. La tecnología de tus ideas.">
+  <title>TECNO PLUS | La tecnología de tus ideas</title>
+  <style>
+    :root{--bg:#070b18;--panel:#0d1428;--panel2:#101b35;--text:#f5f8ff;--muted:#aab6d0;--cyan:#32d9ff;--purple:#9870ff;--line:rgba(154,185,255,.16)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 0%,rgba(92,64,190,.2),transparent 36%),radial-gradient(ellipse at 0% 35%,rgba(0,185,255,.12),transparent 32%),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+    .nav{position:sticky;top:0;z-index:20;background:rgba(7,11,24,.82);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+    .navin{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{display:flex;align-items:center;gap:11px;font-weight:900;letter-spacing:.08em}.brandmark{width:39px;height:39px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg,var(--cyan),var(--purple));color:#061020;font-weight:1000;box-shadow:0 0 26px #32d9ff55}
+    .brand span:last-child{font-size:1.04rem}.links{display:flex;gap:25px;color:var(--muted);font-size:.92rem}.links a:hover{color:var(--cyan)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 19px;border-radius:12px;font-weight:800;border:1px solid transparent;transition:.2s;cursor:pointer}
+    .primary{background:linear-gradient(110deg,var(--cyan),#7b8cff 55%,var(--purple));color:#061020;box-shadow:0 8px 30px #4b9eff35}.primary:hover{transform:translateY(-2px);filter:brightness(1.08)}
+    .secondary{border-color:var(--line);background:#ffffff08;color:var(--text)}.secondary:hover{border-color:var(--cyan);color:var(--cyan)}
+    .hero{padding:94px 0 82px;min-height:610px;display:grid;grid-template-columns:1.12fr .88fr;align-items:center;gap:48px}
+    .eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--cyan);font-size:.78rem;font-weight:900;letter-spacing:.16em;text-transform:uppercase}.dot{width:7px;height:7px;border-radius:50%;background:var(--cyan);box-shadow:0 0 14px var(--cyan)}
+    h1{font-size:clamp(3rem,6.3vw,5.5rem);line-height:.99;letter-spacing:-.065em;margin:20px 0}.gradient{background:linear-gradient(100deg,#fff 8%,var(--cyan) 48%,#b69aff 90%);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .lead{color:var(--muted);font-size:1.12rem;max-width:590px}.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}.proof{display:flex;gap:22px;flex-wrap:wrap;margin-top:38px;color:var(--muted);font-size:.86rem}.proof b{color:#fff}
+    .visual{position:relative;min-height:420px;display:grid;place-items:center}.orb{position:absolute;width:330px;height:330px;border-radius:50%;background:linear-gradient(135deg,#32d9ff24,#9870ff30);filter:blur(2px);box-shadow:0 0 100px #477bff22}
+    .screen{position:relative;width:min(100%,440px);padding:13px;border:1px solid #8acfff55;border-radius:22px;background:linear-gradient(145deg,#182744dd,#080e20ee);box-shadow:0 28px 90px #0009,0 0 45px #32d9ff22;transform:perspective(1000px) rotateY(-8deg) rotateX(3deg)}
+    .screenbar{display:flex;gap:6px;padding:5px 5px 13px;border-bottom:1px solid var(--line)}.screenbar i{width:7px;height:7px;border-radius:50%;background:#7185a8}
+    .mock{padding:26px 22px 22px}.mocklabel{font-size:.65rem;letter-spacing:.16em;color:var(--cyan);font-weight:900}.mock h3{font-size:2rem;line-height:1.08;margin:12px 0}.mock p{color:var(--muted);font-size:.82rem}.mockline{height:8px;border-radius:8px;background:#ffffff13;margin:9px 0}.mockline.short{width:62%}.mockbutton{display:inline-block;margin-top:15px;padding:9px 15px;border-radius:8px;background:linear-gradient(90deg,var(--cyan),var(--purple));color:#071020;font-weight:900;font-size:.75rem}
+    .float{position:absolute;padding:12px 15px;border:1px solid var(--line);border-radius:13px;background:#101a31eF;box-shadow:0 15px 40px #0007;font-size:.8rem;color:#dce8ff}.float.one{top:35px;right:-8px}.float.two{bottom:32px;left:-15px}.float strong{color:var(--cyan)}
+    section{padding:76px 0}.sectionhead{text-align:center;max-width:700px;margin:0 auto 38px}.kicker{color:var(--cyan);font-size:.76rem;font-weight:900;letter-spacing:.16em;text-transform:uppercase}.sectionhead h2{font-size:clamp(2rem,4vw,3.2rem);line-height:1.1;letter-spacing:-.04em;margin:12px 0}.sectionhead p{color:var(--muted);margin:0}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{padding:25px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(145deg,#111c35b8,#0b1225b8);transition:.22s}.card:hover{transform:translateY(-5px);border-color:#32d9ff70;box-shadow:0 18px 45px #0004}.ico{width:46px;height:46px;border-radius:13px;display:grid;place-items:center;background:#32d9ff16;color:var(--cyan);font-size:1.35rem}.card h3{margin:18px 0 8px;font-size:1.1rem}.card p{margin:0;color:var(--muted);font-size:.93rem}
+    .portfolio{display:grid;grid-template-columns:1fr 1fr;gap:18px}.project{min-height:220px;border:1px solid var(--line);border-radius:18px;padding:22px;overflow:hidden;position:relative;background:linear-gradient(135deg,#152c4b,#11132b 65%,#30205a)}.project:nth-child(2){background:linear-gradient(135deg,#122e3d,#151b39 65%,#3c235e)}.project .tag{font-size:.7rem;color:var(--cyan);font-weight:900;letter-spacing:.12em}.project h3{font-size:1.55rem;margin:10px 0 4px}.project p{color:#c0cbe0;max-width:370px;font-size:.9rem}.project:after{content:"";position:absolute;width:180px;height:180px;border:1px solid #70dfff55;border-radius:28px;right:-45px;bottom:-80px;transform:rotate(28deg);box-shadow:0 0 45px #32d9ff20}
+    .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.stepnum{font-size:2rem;font-weight:950;color:var(--cyan);opacity:.9}
+    .cta{border:1px solid #5dcfff55;border-radius:24px;padding:48px;background:radial-gradient(ellipse at 100% 0%,#7555c533,transparent 45%),linear-gradient(130deg,#10223a,#11142b);text-align:center;box-shadow:0 25px 70px #0004}.cta h2{font-size:clamp(2rem,4vw,3.1rem);line-height:1.1;margin:10px 0}.cta p{color:var(--muted);max-width:600px;margin:0 auto 25px}
+    footer{padding:28px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    .wa{position:fixed;right:20px;bottom:20px;z-index:30;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:#20c76a;color:#042311;font-size:1.55rem;font-weight:1000;box-shadow:0 8px 30px #20c76a55;border:2px solid #a6ffd0}
+    @media(max-width:800px){.links{display:none}.hero{grid-template-columns:1fr;padding:65px 0 40px;gap:10px}.visual{min-height:360px}.screen{transform:none}.float.one{right:0}.float.two{left:0}.grid,.steps{grid-template-columns:1fr}.portfolio{grid-template-columns:1fr}section{padding:58px 0}.cta{padding:35px 22px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+  </style>
+</head>
+<body>
+  <header class="nav"><div class="wrap navin">
+    <a class="brand" href="#inicio" aria-label="TECNO PLUS inicio"><span class="brandmark">TP+</span><span>TECNO <span class="gradient">PLUS</span></span></a>
+    <nav class="links"><a href="#servicios">Servicios</a><a href="#proyectos">Proyectos</a><a href="#proceso">Cómo trabajamos</a><a href="#contacto">Contacto</a></nav>
+    <a class="btn secondary" href="https://wa.me/573126235794?text=Hola%20TECNO%20PLUS%2C%20quiero%20informaci%C3%B3n%20sobre%20una%20p%C3%A1gina%20web.">Hablemos ↗</a>
+  </div></header>
+  <main>
+    <section class="wrap hero" id="inicio">
+      <div>
+        <div class="eyebrow"><span class="dot"></span> Ideas que se convierten en experiencias digitales</div>
+        <h1>Tu presencia digital empieza <span class="gradient">aquí.</span></h1>
+        <p class="lead">Diseñamos páginas web modernas, atractivas y adaptadas a tu negocio. Dale vida a tus ideas con una experiencia digital hecha para destacar.</p>
+        <div class="actions">
+          <a class="btn primary" href="https://wa.me/573126235794?text=Hola%20TECNO%20PLUS%2C%20quiero%20cotizar%20mi%20p%C3%A1gina%20web.">Cotizar mi página web ↗</a>
+          <a class="btn secondary" href="#servicios">Explorar servicios ↓</a>
+        </div>
+        <div class="proof"><span>✦ <b>Diseño moderno</b></span><span>✦ <b>Adaptable a móviles</b></span><span>✦ <b>Atención directa</b></span></div>
+      </div>
+      <div class="visual" aria-label="Vista ilustrativa de una página web">
+        <div class="orb"></div>
+        <div class="screen"><div class="screenbar"><i></i><i></i><i></i></div><div class="mock">
+          <div class="mocklabel">TU MARCA • TU FUTURO</div><h3>Diseño que<br><span class="gradient">conecta.</span></h3>
+          <p>Una experiencia digital clara, moderna y pensada para tus clientes.</p>
+          <div class="mockline"></div><div class="mockline short"></div><span class="mockbutton">DESCUBRIR MÁS ↗</span>
+        </div></div>
+        <div class="float one">✧ <strong>Diseño web</strong><br>con identidad propia</div>
+        <div class="float two">▣ <strong>100% adaptable</strong><br>móvil · tablet · PC</div>
+      </div>
+    </section>
+    <section id="servicios"><div class="wrap">
+      <div class="sectionhead"><div class="kicker">Lo que hacemos</div><h2>Soluciones digitales para <span class="gradient">tus ideas.</span></h2><p>Una presencia online profesional puede ayudarte a mostrar lo que haces y conectar con más personas.</p></div>
+      <div class="grid">
+        <article class="card"><div class="ico">▣</div><h3>Páginas web empresariales</h3><p>Presenta tu negocio, tus servicios y tu información en un sitio claro y profesional.</p></article>
+        <article class="card"><div class="ico">◇</div><h3>Landing pages</h3><p>Páginas enfocadas en presentar una oferta, promocionar un producto o recibir contactos.</p></article>
+        <article class="card"><div class="ico">✧</div><h3>Diseño web personalizado</h3><p>Colores, secciones y estilo visual pensados para reflejar la identidad de tu marca.</p></article>
+      </div>
+    </div></section>
+    <section id="proyectos"><div class="wrap">
+      <div class="sectionhead"><div class="kicker">Ideas en pantalla</div><h2>Diseños que cuentan <span class="gradient">historias.</span></h2><p>Estos son conceptos de muestra. Podemos crear una propuesta adaptada a cada proyecto.</p></div>
+      <div class="portfolio">
+        <article class="project"><div class="tag">CONCEPTO 01 · NEGOCIOS</div><h3>Tu negocio, en línea.</h3><p>Una web elegante para presentar servicios, horarios, ubicación y formas de contacto.</p></article>
+        <article class="project"><div class="tag">CONCEPTO 02 · MARCAS</div><h3>Una identidad que destaca.</h3><p>Una landing page moderna para lanzar una marca, producto o proyecto digital.</p></article>
+      </div>
+    </div></section>
+    <section id="proceso"><div class="wrap">
+      <div class="sectionhead"><div class="kicker">Así de sencillo</div><h2>De la idea al <span class="gradient">sitio web.</span></h2><p>Un proceso claro para entender lo que necesitas y construir una propuesta.</p></div>
+      <div class="steps">
+        <article class="card"><div class="stepnum">01</div><h3>Cuéntanos tu idea</h3><p>Nos explicas qué hace tu negocio y qué necesitas conseguir con tu página.</p></article>
+        <article class="card"><div class="stepnum">02</div><h3>Diseñamos la propuesta</h3><p>Definimos estructura, estilo visual y contenido para tu sitio.</p></article>
+        <article class="card"><div class="stepnum">03</div><h3>Construimos contigo</h3><p>Revisamos los detalles y avanzamos hacia una web lista para presentar tu marca.</p></article>
+      </div>
+    </div></section>
+    <section id="contacto"><div class="wrap"><div class="cta">
+      <div class="kicker">Hagamos algo increíble</div>
+      <h2>Tu próxima página web<br><span class="gradient">comienza con un mensaje.</span></h2>
+      <p>Cuéntanos qué tienes en mente. Escríbenos por WhatsApp y conversemos sobre tu proyecto.</p>
+      <a class="btn primary" href="https://wa.me/573126235794?text=Hola%20TECNO%20PLUS%2C%20quiero%20hablar%20sobre%20mi%20proyecto%20web.">Cotizar por WhatsApp ↗</a>
+    </div></div></section>
+  </main>
+  <footer><div class="wrap foot"><span>© <span id="year"></span> TECNO PLUS. Todos los derechos reservados.</span><span>La tecnología de tus ideas.</span></div></footer>
+  <a class="wa" href="https://wa.me/573126235794?text=Hola%20TECNO%20PLUS%2C%20quiero%20informaci%C3%B3n." aria-label="Contactar por WhatsApp" title="Escríbenos por WhatsApp">✆</a>
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>

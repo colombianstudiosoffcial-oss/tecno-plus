@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+<defs><linearGradient id="ring" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#00eaff"/><stop offset=".48" stop-color="#167cff"/><stop offset="1" stop-color="#ec20ff"/></linearGradient><linearGradient id="plus" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#00eaff"/><stop offset="1" stop-color="#e42aff"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<circle cx="300" cy="300" r="282" fill="#050b20" stroke="url(#ring)" stroke-width="13" filter="url(#glow)"/>
+<g fill="none" stroke="#00cfff" stroke-width="5" opacity=".8"><path d="M60 190h65l28-28v-50l45-42M540 390h-62l-30 30v45l-45 45"/><circle cx="196" cy="70" r="7"/><circle cx="403" cy="510" r="7"/></g>
+<g transform="translate(0 0)" stroke="url(#ring)" stroke-width="7" fill="#07152d"><rect x="155" y="92" width="290" height="170" rx="17"/><path d="M132 274h336l-28 24H160z" fill="#172b50"/><path d="M260 160l-38 29 38 28M340 160l38 29-38 28M313 147l-27 86" fill="none" stroke="#00eaff" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="300" y="365" text-anchor="middle" font-family="Arial,sans-serif" font-size="76" font-style="italic" font-weight="900" fill="#fff" stroke="#071020" stroke-width="5" paint-order="stroke">TECNO</text>
+<text x="300" y="438" text-anchor="middle" font-family="Arial,sans-serif" font-size="83" font-style="italic" font-weight="900" fill="url(#plus)" stroke="#071020" stroke-width="4" paint-order="stroke">PLUS</text>
+<text x="300" y="486" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="2" fill="#fff">LA TECNOLOGÍA DE TUS IDEAS</text>
+<text x="300" y="528" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" letter-spacing="3" fill="#a9c9ee">CREA · DISEÑA · CONECTA</text>
+</svg>
